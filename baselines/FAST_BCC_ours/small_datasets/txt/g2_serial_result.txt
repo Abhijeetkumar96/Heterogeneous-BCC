@@ -1,0 +1,45 @@
+9	18
+cut vertex status
+0 1
+1 1
+2 1
+3 0
+4 1
+5 0
+6 0
+7 0
+8 0
+cut edge status
+6
+1 5
+0 1
+2 3
+2 4
+0 2
+0 6
+Explicit BCC's
+7
+1 <-bcc_num|bcc_size-> 1
+1 5
+
+2 <-bcc_num|bcc_size-> 1
+0 1
+
+3 <-bcc_num|bcc_size-> 1
+2 3
+
+4 <-bcc_num|bcc_size-> 3
+4 8
+7 8
+4 7
+
+5 <-bcc_num|bcc_size-> 1
+2 4
+
+6 <-bcc_num|bcc_size-> 1
+0 2
+
+7 <-bcc_num|bcc_size-> 1
+0 6
+
+4	6	7

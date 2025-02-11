@@ -1,0 +1,513 @@
+Processing file: /DATA/graphwork/cs22s501/datasets/AGATHA_2015.egr
+Number of vertices: 183964077
+Number of edges: 5794362994
+Processing file: /DATA/graphwork/cs22s501/datasets/clueweb12.egr
+Processing file: /DATA/graphwork/cs22s501/datasets/com-Friendster.egr
+Number of vertices: 65608366
+Number of edges: 1806067135
+Processing file: /DATA/graphwork/cs22s501/datasets/GAP-kron.egr
+Number of vertices: 134217726
+Number of edges: 2182796584
+Processing file: /DATA/graphwork/cs22s501/datasets/GAP-twitter.egr
+Number of vertices: 61578415
+Number of edges: 1222439231
+Last CC time using chrono: 46.3251 ms.
+
+Total execution time for Fast-BCC (Ours): 1606.65 ms.
+
+Function execution times:
+Time of Tages : 833.91 ms
+Time of Eulerian Tour : 493.46 ms
+Time of AST Construction : 232.96 ms
+Time of Last CC : 46.31 ms
+
+Number of Bi-Connected Components: 21861048
+Processing file: /DATA/graphwork/cs22s501/datasets/GAP-urand.egr
+Number of vertices: 134217728
+Number of edges: 2147483370
+Processing file: /DATA/graphwork/cs22s501/datasets/GAP-web.egr
+Number of vertices: 50636151
+Number of edges: 1810063452
+Processing file: /DATA/graphwork/cs22s501/datasets/it-2004.egr
+Number of vertices: 41291594
+Number of edges: 1027475925
+Last CC time using chrono: 15.7935 ms.
+
+Total execution time for Fast-BCC (Ours): 416.172 ms.
+
+Function execution times:
+Time of Eulerian Tour : 208.89 ms
+Time of Tages : 132.01 ms
+Time of AST Construction : 59.49 ms
+Time of Last CC : 15.78 ms
+
+Number of Bi-Connected Components: 4912426
+Processing file: /DATA/graphwork/cs22s501/datasets/MOLIERE_2016.egr
+Number of vertices: 30239687
+Number of edges: 3338675708
+Processing file: /DATA/graphwork/cs22s501/datasets/sk-2005.egr
+Number of vertices: 50636154
+Number of edges: 1810063455
+Processing file: /DATA/graphwork/cs22s501/datasets/twitter7.egr
+Number of vertices: 41652230
+Number of edges: 1202513046
+Last CC time using chrono: 34.1855 ms.
+
+Total execution time for Fast-BCC (Ours): 1421.46 ms.
+
+Function execution times:
+Time of Tages : 789.30 ms
+Time of Eulerian Tour : 378.78 ms
+Time of AST Construction : 219.20 ms
+Time of Last CC : 34.17 ms
+
+Number of Bi-Connected Components: 1934864
+Processing file: /DATA/graphwork/cs22s501/datasets/uk-union-2006-06-2007-05-underlying.egr
+Number of vertices: 133633039
+Number of edges: 4665489787
+Processing file: /DATA/graphwork/cs22s501/datasets/webbase-2001.egr
+Number of vertices: 118142155
+Number of edges: 857530811
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/arabic-2005.egr
+Number of vertices: 22744080
+Number of edges: 553903601
+Last CC time using chrono: 8.02008 ms.
+
+Total execution time for Fast-BCC (Ours): 226.421 ms.
+
+Function execution times:
+Time of Eulerian Tour : 114.03 ms
+Time of Tages : 71.31 ms
+Time of AST Construction : 33.07 ms
+Time of Last CC : 8.01 ms
+
+Number of Bi-Connected Components: 2596133
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/as-Skitter.egr
+Number of vertices: 1696415
+Number of edges: 11096053
+Last CC time using chrono: 0.358702 ms.
+
+Total execution time for Fast-BCC (Ours): 10.6072 ms.
+
+Function execution times:
+Time of Eulerian Tour : 6.79 ms
+Time of Tages : 2.96 ms
+Time of AST Construction : 0.50 ms
+Time of Last CC : 0.35 ms
+
+Number of Bi-Connected Components: 239476
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/com-Orkut.egr
+Number of vertices: 3072441
+Number of edges: 117185083
+Last CC time using chrono: 0.700631 ms.
+
+Total execution time for Fast-BCC (Ours): 31.1732 ms.
+
+Function execution times:
+Time of Eulerian Tour : 14.06 ms
+Time of Tages : 12.35 ms
+Time of AST Construction : 4.07 ms
+Time of Last CC : 0.69 ms
+
+Number of Bi-Connected Components: 68117
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/coPapersCiteseer.egr
+Number of vertices: 434102
+Number of edges: 16036720
+Last CC time using chrono: 0.111939 ms.
+
+Total execution time for Fast-BCC (Ours): 4.15174 ms.
+
+Function execution times:
+Time of Tages : 2.13 ms
+Time of Eulerian Tour : 1.26 ms
+Time of AST Construction : 0.66 ms
+Time of Last CC : 0.10 ms
+
+Number of Bi-Connected Components: 10421
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/coPapersDBLP.egr
+Number of vertices: 540486
+Number of edges: 15245729
+Last CC time using chrono: 0.120867 ms.
+
+Total execution time for Fast-BCC (Ours): 4.30314 ms.
+
+Function execution times:
+Time of Tages : 2.10 ms
+Time of Eulerian Tour : 1.51 ms
+Time of AST Construction : 0.58 ms
+Time of Last CC : 0.11 ms
+
+Number of Bi-Connected Components: 15886
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/delaunay_n24.egr
+Number of vertices: 16777216
+Number of edges: 50331601
+Last CC time using chrono: 8.93369 ms.
+
+Total execution time for Fast-BCC (Ours): 151.58 ms.
+
+Function execution times:
+Time of Eulerian Tour : 96.88 ms
+Time of Tages : 37.94 ms
+Time of Last CC : 8.92 ms
+Time of AST Construction : 7.83 ms
+
+Number of Bi-Connected Components: 1
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/eu-2005.egr
+Number of vertices: 862664
+Number of edges: 16138468
+Last CC time using chrono: 0.174671 ms.
+
+Total execution time for Fast-BCC (Ours): 6.25053 ms.
+
+Function execution times:
+Time of Eulerian Tour : 2.69 ms
+Time of Tages : 2.59 ms
+Time of AST Construction : 0.80 ms
+Time of Last CC : 0.17 ms
+
+Number of Bi-Connected Components: 52786
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/europe_osm.egr
+Number of vertices: 50912018
+Number of edges: 54054660
+Last CC time using chrono: 23.8452 ms.
+
+Total execution time for Fast-BCC (Ours): 379.782 ms.
+
+Function execution times:
+Time of Eulerian Tour : 270.01 ms
+Time of Tages : 73.19 ms
+Time of Last CC : 23.83 ms
+Time of AST Construction : 12.74 ms
+
+Number of Bi-Connected Components: 11497751
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/GAP-road.egr
+Number of vertices: 23947347
+Number of edges: 28854312
+Last CC time using chrono: 13.9631 ms.
+
+Total execution time for Fast-BCC (Ours): 182.669 ms.
+
+Function execution times:
+Time of Eulerian Tour : 128.05 ms
+Time of Tages : 35.21 ms
+Time of Last CC : 13.95 ms
+Time of AST Construction : 5.46 ms
+
+Number of Bi-Connected Components: 7367562
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/germany_osm.egr
+Number of vertices: 11548845
+Number of edges: 12369181
+Last CC time using chrono: 4.81058 ms.
+
+Total execution time for Fast-BCC (Ours): 85.2549 ms.
+
+Function execution times:
+Time of Eulerian Tour : 61.44 ms
+Time of Tages : 16.11 ms
+Time of Last CC : 4.80 ms
+Time of AST Construction : 2.91 ms
+
+Number of Bi-Connected Components: 2522795
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/higgs-twitter.egr
+Number of vertices: 456626
+Number of edges: 12508568
+Last CC time using chrono: 0.145084 ms.
+
+Total execution time for Fast-BCC (Ours): 4.09795 ms.
+
+Function execution times:
+Time of Tages : 2.08 ms
+Time of Eulerian Tour : 1.44 ms
+Time of AST Construction : 0.44 ms
+Time of Last CC : 0.14 ms
+
+Number of Bi-Connected Components: 24901
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/hollywood-2009.egr
+Number of vertices: 1139905
+Number of edges: 56420218
+Last CC time using chrono: 0.266822 ms.
+
+Total execution time for Fast-BCC (Ours): 11.1907 ms.
+
+Function execution times:
+Time of Tages : 4.41 ms
+Time of Eulerian Tour : 4.36 ms
+Time of AST Construction : 2.16 ms
+Time of Last CC : 0.26 ms
+
+Number of Bi-Connected Components: 72854
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/hugebubbles-00020.egr
+Number of vertices: 21198119
+Number of edges: 31790179
+Last CC time using chrono: 23.362 ms.
+
+Total execution time for Fast-BCC (Ours): 260.648 ms.
+
+Function execution times:
+Time of Eulerian Tour : 169.96 ms
+Time of Tages : 53.61 ms
+Time of Last CC : 23.35 ms
+Time of AST Construction : 13.73 ms
+
+Number of Bi-Connected Components: 1
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/in-2004.egr
+Number of vertices: 1382908
+Number of edges: 13591606
+Last CC time using chrono: 0.307903 ms.
+
+Total execution time for Fast-BCC (Ours): 9.92413 ms.
+
+Function execution times:
+Time of Eulerian Tour : 5.43 ms
+Time of Tages : 3.18 ms
+Time of AST Construction : 1.02 ms
+Time of Last CC : 0.30 ms
+
+Number of Bi-Connected Components: 289155
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/indochina-2004.egr
+Number of vertices: 7414866
+Number of edges: 150985113
+Last CC time using chrono: 2.31864 ms.
+
+Total execution time for Fast-BCC (Ours): 67.5248 ms.
+
+Function execution times:
+Time of Eulerian Tour : 36.21 ms
+Time of Tages : 19.72 ms
+Time of AST Construction : 9.29 ms
+Time of Last CC : 2.31 ms
+
+Number of Bi-Connected Components: 1303360
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kmer_A2a.egr
+Number of vertices: 170728175
+Number of edges: 180297938
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kmer_P1a.egr
+Number of vertices: 139353211
+Number of edges: 148922935
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kmer_U1a.egr
+Number of vertices: 67716231
+Number of edges: 69433412
+Last CC time using chrono: 76.939 ms.
+
+Total execution time for Fast-BCC (Ours): 1364.97 ms.
+
+Function execution times:
+Time of Eulerian Tour : 873.19 ms
+Time of Tages : 369.20 ms
+Time of Last CC : 76.93 ms
+Time of AST Construction : 45.65 ms
+
+Number of Bi-Connected Components: 21783832
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kmer_V1r.egr
+Number of vertices: 214005017
+Number of edges: 232705460
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kmer_V2a.egr
+Number of vertices: 55042369
+Number of edges: 58624142
+Last CC time using chrono: 63.3821 ms.
+
+Total execution time for Fast-BCC (Ours): 1043.81 ms.
+
+Function execution times:
+Time of Eulerian Tour : 670.65 ms
+Time of Tages : 274.12 ms
+Time of Last CC : 63.37 ms
+Time of AST Construction : 35.66 ms
+
+Number of Bi-Connected Components: 9796500
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kron_g500-logn18.egr
+Number of vertices: 262144
+Number of edges: 10634682
+Last CC time using chrono: 0.113923 ms.
+
+Total execution time for Fast-BCC (Ours): 7.72419 ms.
+
+Function execution times:
+Time of AST Construction : 4.66 ms
+Time of Tages : 1.94 ms
+Time of Eulerian Tour : 1.02 ms
+Time of Last CC : 0.11 ms
+
+Number of Bi-Connected Components: 79315
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kron_g500-logn19.egr
+Number of vertices: 524288
+Number of edges: 21895926
+Last CC time using chrono: 0.159041 ms.
+
+Total execution time for Fast-BCC (Ours): 10.1019 ms.
+
+Function execution times:
+Time of AST Construction : 5.36 ms
+Time of Tages : 2.96 ms
+Time of Eulerian Tour : 1.63 ms
+Time of Last CC : 0.15 ms
+
+Number of Bi-Connected Components: 172125
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kron_g500-logn20.egr
+Number of vertices: 1048576
+Number of edges: 44872781
+Last CC time using chrono: 0.264849 ms.
+
+Total execution time for Fast-BCC (Ours): 14.594 ms.
+
+Function execution times:
+Time of Tages : 5.39 ms
+Time of AST Construction : 4.95 ms
+Time of Eulerian Tour : 4.00 ms
+Time of Last CC : 0.25 ms
+
+Number of Bi-Connected Components: 370045
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/kron_g500-logn21.egr
+Number of vertices: 2097152
+Number of edges: 91594090
+Last CC time using chrono: 0.53152 ms.
+
+Total execution time for Fast-BCC (Ours): 26.7377 ms.
+
+Function execution times:
+Time of Tages : 10.08 ms
+Time of Eulerian Tour : 9.57 ms
+Time of AST Construction : 6.57 ms
+Time of Last CC : 0.52 ms
+
+Number of Bi-Connected Components: 791762
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/ljournal-2008.egr
+Number of vertices: 5363260
+Number of edges: 49514345
+Last CC time using chrono: 2.26246 ms.
+
+Total execution time for Fast-BCC (Ours): 51.3647 ms.
+
+Function execution times:
+Time of Eulerian Tour : 32.62 ms
+Time of Tages : 12.88 ms
+Time of AST Construction : 3.61 ms
+Time of Last CC : 2.25 ms
+
+Number of Bi-Connected Components: 1321084
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/rgg_n_2_23_s0.egr
+Number of vertices: 8388608
+Number of edges: 63501397
+Last CC time using chrono: 3.43685 ms.
+
+Total execution time for Fast-BCC (Ours): 73.7556 ms.
+
+Function execution times:
+Time of Eulerian Tour : 41.97 ms
+Time of Tages : 18.24 ms
+Time of AST Construction : 10.13 ms
+Time of Last CC : 3.43 ms
+
+Number of Bi-Connected Components: 57
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/rgg_n_2_24_s0.egr
+Number of vertices: 16777216
+Number of edges: 132557201
+Last CC time using chrono: 6.86332 ms.
+
+Total execution time for Fast-BCC (Ours): 142.855 ms.
+
+Function execution times:
+Time of Eulerian Tour : 85.31 ms
+Time of Tages : 36.47 ms
+Time of AST Construction : 14.22 ms
+Time of Last CC : 6.85 ms
+
+Number of Bi-Connected Components: 64
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/road_usa.egr
+Number of vertices: 23947347
+Number of edges: 28854312
+Last CC time using chrono: 13.7551 ms.
+
+Total execution time for Fast-BCC (Ours): 183.504 ms.
+
+Function execution times:
+Time of Eulerian Tour : 129.36 ms
+Time of Tages : 34.94 ms
+Time of Last CC : 13.75 ms
+Time of AST Construction : 5.46 ms
+
+Number of Bi-Connected Components: 7367583
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/soc-LiveJournal1.egr
+Number of vertices: 4847571
+Number of edges: 42853112
+Last CC time using chrono: 1.66706 ms.
+
+Total execution time for Fast-BCC (Ours): 43.226 ms.
+
+Function execution times:
+Time of Eulerian Tour : 27.67 ms
+Time of Tages : 11.33 ms
+Time of AST Construction : 2.56 ms
+Time of Last CC : 1.66 ms
+
+Number of Bi-Connected Components: 1135691
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/sx-stackoverflow.egr
+Number of vertices: 2601977
+Number of edges: 28207097
+Last CC time using chrono: 0.705642 ms.
+
+Total execution time for Fast-BCC (Ours): 20.9005 ms.
+
+Function execution times:
+Time of Eulerian Tour : 12.72 ms
+Time of Tages : 5.80 ms
+Time of AST Construction : 1.68 ms
+Time of Last CC : 0.70 ms
+
+Number of Bi-Connected Components: 649071
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/uk-2002.egr
+Number of vertices: 18520486
+Number of edges: 261825616
+Last CC time using chrono: 6.87958 ms.
+
+Total execution time for Fast-BCC (Ours): 171.931 ms.
+
+Function execution times:
+Time of Eulerian Tour : 96.71 ms
+Time of Tages : 47.94 ms
+Time of AST Construction : 20.41 ms
+Time of Last CC : 6.87 ms
+
+Number of Bi-Connected Components: 2549271
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/uk-2005.egr
+Number of vertices: 39459925
+Number of edges: 783040030
+Last CC time using chrono: 16.0867 ms.
+
+Total execution time for Fast-BCC (Ours): 401.138 ms.
+
+Function execution times:
+Time of Eulerian Tour : 205.54 ms
+Time of Tages : 125.75 ms
+Time of AST Construction : 53.77 ms
+Time of Last CC : 16.08 ms
+
+Number of Bi-Connected Components: 4342581
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/web-BerkStan.egr
+Number of vertices: 685230
+Number of edges: 6650145
+Last CC time using chrono: 0.155544 ms.
+
+Total execution time for Fast-BCC (Ours): 4.33533 ms.
+
+Function execution times:
+Time of Tages : 1.93 ms
+Time of Eulerian Tour : 1.92 ms
+Time of AST Construction : 0.34 ms
+Time of Last CC : 0.15 ms
+
+Number of Bi-Connected Components: 61818
+Processing file: /DATA/graphwork/cs22s501/medium_datasets/wiki-topcats.egr
+Number of vertices: 1791489
+Number of edges: 25444207
+Last CC time using chrono: 0.41342 ms.
+
+Total execution time for Fast-BCC (Ours): 13.7185 ms.
+
+Function execution times:
+Time of Eulerian Tour : 7.97 ms
+Time of Tages : 4.22 ms
+Time of AST Construction : 1.12 ms
+Time of Last CC : 0.40 ms
+
+Number of Bi-Connected Components: 6349
